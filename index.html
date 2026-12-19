@@ -41,6 +41,24 @@ footer{background:#041c2c;color:#9fb8c6;text-align:center;padding:28px 20px;line
 .wa{position:fixed;bottom:22px;inset-inline-end:22px;background:#25d366;color:#fff;font-weight:800;padding:14px 22px;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:60}
 [lang-en]{display:none!important}body.en [lang-en]{display:block!important}body.en [lang-ar]{display:none!important}
 body.en span[lang-en]{display:inline!important}
+
+.reveal{opacity:0;transform:translateY(34px);transition:all .8s ease}.reveal.in{opacity:1;transform:none}
+.hero{background-attachment:fixed}
+.card,.proj{transition:transform .35s,box-shadow .35s}.card:hover,.proj:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(6,40,61,.18)}
+.proj img{transition:transform .6s}.proj:hover img{transform:scale(1.07)}.proj{overflow:hidden}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.gallery img{height:220px;width:100%;object-fit:cover;border-radius:14px;transition:transform .5s}.gallery img:hover{transform:scale(1.04)}
+.timeline{border-inline-start:3px solid var(--gold);padding-inline-start:26px;display:grid;gap:26px}
+.timeline div{position:relative}.timeline div::before{content:'';position:absolute;inset-inline-start:-36px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--teal);border:3px solid #fff;box-shadow:0 0 0 2px var(--teal)}
+.timeline b{color:var(--teal)}
+.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.client{background:var(--navy);color:#fff;border-radius:16px;padding:28px;text-align:center;font-weight:700;line-height:1.8}
+.client small{display:block;color:var(--gold);font-weight:500}
+details{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:14px;box-shadow:0 4px 18px rgba(6,40,61,.07)}
+summary{font-weight:800;color:var(--navy);cursor:pointer}details p{color:var(--mut);line-height:1.9;margin-top:10px}
+form{display:grid;gap:14px;margin-top:24px}input,textarea,select{padding:15px;border:0;border-radius:12px;font-size:16px;width:100%}
+.marquee{overflow:hidden;background:var(--gold);color:var(--navy);font-weight:800;padding:12px 0;white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{from{transform:translateX(0)}to{transform:translateX(50%)}}
 @media(max-width:820px){.links{display:none}.stats-in{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}}
 </style></head><body>
 <header><div class="nav"><img src="tshyd_emblem.png" alt="TSHYD">
@@ -115,13 +133,86 @@ body.en span[lang-en]{display:inline!important}
 <a class="btn" href="#contact"><span lang-ar>تحدث مع فريقنا</span><span lang-en>Talk to Our Team</span></a>
 </div></div></section>
 
+
+<div class="marquee"><div>Marine Construction ✦ Dredging ✦ Breakwaters ✦ Quay Walls ✦ Coastal Protection ✦ Ports &amp; Marinas ✦ Subsea Works ✦ Hydrographic Survey ✦&nbsp;</div></div>
+
+<section class="reveal"><h2 lang-ar>شركات المجموعة</h2><h2 lang-en>Group Companies</h2>
+<p class="sub" lang-ar>تشييد جزء من مجموعة البحر الأحمر العالمية بشركات متخصصة في المقاولات والتكريك والخدمات البحرية والتجارة والصناعة.</p>
+<p class="sub" lang-en>TSHYD is part of Red Sea International Group, with specialised companies in contracting, dredging, marine services, trading and industry.</p>
+<div class="grid">
+<div class="card"><h3>TSHYD International Contracting</h3><p lang-ar>مقاولات بحرية وطرق — الإمارات</p><p lang-en>Marine &amp; road contracting — UAE</p></div>
+<div class="card"><h3>Red Sea International Dredging</h3><p lang-ar>أعمال التكريك وتعميق الممرات</p><p lang-en>Dredging and channel deepening</p></div>
+<div class="card"><h3>Red Sea International Marine Services</h3><p lang-ar>خدمات بحرية وغوص ومسح</p><p lang-en>Marine services, diving and survey</p></div>
+<div class="card"><h3>Red Sea Steel</h3><p lang-ar>هياكل وأعمال معدنية</p><p lang-en>Steel structures and fabrication</p></div>
+<div class="card"><h3>Red Sea International Trading</h3><p lang-ar>تجارة مواد ومعدات الإنشاء</p><p lang-en>Construction materials and equipment trading</p></div>
+<div class="card"><h3>Red Sea International — Oman</h3><p lang-ar>فرع سلطنة عُمان — مسقط</p><p lang-en>Oman branch — Muscat</p></div>
+</div></section>
+
+<section class="reveal"><h2 lang-ar>لماذا تشييد؟</h2><h2 lang-en>Why TSHYD?</h2>
+<div class="grid">
+<div class="card"><h3 lang-ar>خبرة بحرية متخصصة</h3><h3 lang-en>Specialised Marine Expertise</h3><p lang-ar>فرق متخصصة في المنصات البحرية والمنزلقات والتكريك وحواجز الأمواج، وغواصون خبراء ومعدات تحت الماء.</p><p lang-en>Dedicated marine platform, slipway, dredging and breakwater teams, expert divers and underwater equipment.</p></div>
+<div class="card"><h3 lang-ar>جودة وسلامة وبيئة</h3><h3 lang-en>Quality, Safety &amp; Environment</h3><p lang-ar>نظام جودة ISO 9001:2015 وسياسات جودة وسلامة وبيئة مطبقة في كل موقع.</p><p lang-en>ISO 9001:2015 quality system with quality, safety and environmental policies on every site.</p></div>
+<div class="card"><h3 lang-ar>تنفيذ متكامل</h3><h3 lang-en>Integrated Delivery</h3><p lang-ar>من التصميم والهندسة والمسح إلى التنفيذ وإدارة المشروع وضبط التكلفة والجودة.</p><p lang-en>From design, engineering and survey to execution, project management, cost control and QA/QC.</p></div>
+<div class="card"><h3 lang-ar>حضور إقليمي</h3><h3 lang-en>Regional Presence</h3><p lang-ar>مكاتب وعمليات في الإمارات ومصر وعُمان والسعودية، و1,500 موظف بالمجموعة.</p><p lang-en>Offices and operations in the UAE, Egypt, Oman and Saudi Arabia, with 1,500 group employees.</p></div>
+</div></section>
+
+<section class="reveal"><h2 lang-ar>معرض المشاريع</h2><h2 lang-en>Project Gallery</h2>
+<div class="gallery">
+<img src="kalba_breakwater.jpg" alt="Kalba breakwater"><img src="assets/hero.webp" alt="Breakwater construction">
+<img src="kalba_platform.jpg" alt="Kalba platform"><img src="assets/dredger.webp" alt="Dredger">
+<img src="kalba_slipway.jpg" alt="Kalba slipway"><img src="assets/marina.webp" alt="Marina">
+<img src="arish_port_dredging.jpg" alt="Arish dredging"><img src="lake_mariout_dredging.jpg" alt="Lake Mariout">
+<img src="portsaid_water_intake.jpg" alt="Port Said intake">
+</div></section>
+
+<section class="reveal"><h2 lang-ar>محطات في مسيرتنا بالإمارات</h2><h2 lang-en>UAE Milestones</h2>
+<div class="timeline">
+<div><b>2023</b><p lang-ar>إصدار رخصة دبي للمقاولات البحرية والموانئ والطرق.</p><p lang-en>Dubai licence issued for ports, marine and road contracting.</p></div>
+<div><b>2024</b><p lang-ar>إحالة مشاريع كلباء البحرية R-1705 وR1721 وR-1764 من هيئة الطرق والمواصلات بالشارقة، وافتتاح فرع الشارقة وفرع عُمان.</p><p lang-en>Kalba marine projects R-1705, R1721 and R-1764 awarded by Sharjah RTA; Sharjah and Oman branches established.</p></div>
+<div><b>2025</b><p lang-ar>استكمال أعمال حماية شاطئ كورنيش كلباء والأعمال البحرية خلف سوق الجبيل.</p><p lang-en>Completion of Kalba Corniche beach protection and marine works behind Al-Jubail Market.</p></div>
+</div></section>
+
+<section class="reveal"><h2 lang-ar>عملاؤنا وشركاؤنا</h2><h2 lang-en>Clients &amp; Partners</h2>
+<div class="clients">
+<div class="client">Sharjah Roads &amp; Transport Authority<small>Government of Sharjah</small></div>
+<div class="client">Jacobs<small>Consultant</small></div>
+<div class="client">Fugro Middle East<small>Consultant / PMC</small></div>
+<div class="client">Egyptian Marine Authorities<small>Ports &amp; Coastal Works</small></div>
+</div></section>
+
+<section class="reveal"><h2 lang-ar>الجودة والسلامة والبيئة</h2><h2 lang-en>Quality, Safety &amp; Environment</h2>
+<p class="sub" lang-ar>نلتزم بتنفيذ المشاريع بمعايير عالمية مع حماية فرقنا والبيئة البحرية والمجتمعات الساحلية التي نعمل بها.</p>
+<p class="sub" lang-en>We deliver to international standards while protecting our teams, the marine environment and the coastal communities we work in.</p>
+<div class="grid">
+<div class="card"><h3>ISO 9001:2015</h3><p lang-ar>نظام إدارة جودة معتمد لأعمال الإنشاءات والأعمال البحرية.</p><p lang-en>Certified quality management for construction and marine works.</p></div>
+<div class="card"><h3 lang-ar>سلامة أولًا</h3><h3 lang-en>Safety First</h3><p lang-ar>خطط سلامة لكل موقع وفرق غوص وأعمال بحرية مدربة ومجهزة.</p><p lang-en>Site safety plans with trained and equipped diving and marine teams.</p></div>
+<div class="card"><h3 lang-ar>حماية البيئة البحرية</h3><h3 lang-en>Marine Environment</h3><p lang-ar>إجراءات بيئية في التكريك والردم وحماية الشواطئ والموائل الساحلية.</p><p lang-en>Environmental controls in dredging, reclamation and coastal protection.</p></div>
+</div></section>
+
+<section class="reveal"><h2 lang-ar>أسئلة شائعة</h2><h2 lang-en>Frequently Asked Questions</h2>
+<details><summary><span lang-ar>ما نطاق أعمال تشييد؟</span><span lang-en>What does TSHYD do?</span></summary><p lang-ar>مقاولات بحرية وموانئ وتكريك وحواجز أمواج وحماية شواطئ وأعمال تحت الماء وطرق وإنشاءات مدنية.</p><p lang-en>Marine and port contracting, dredging, breakwaters, coastal protection, subsea works, roads and civil construction.</p></details>
+<details><summary><span lang-ar>أين تعمل الشركة؟</span><span lang-en>Where do you operate?</span></summary><p lang-ar>الإمارات ومصر وعُمان والسعودية ضمن مجموعة البحر الأحمر العالمية.</p><p lang-en>The UAE, Egypt, Oman and Saudi Arabia within Red Sea International Group.</p></details>
+<details><summary><span lang-ar>كيف أطلب عرض سعر؟</span><span lang-en>How do I request a proposal?</span></summary><p lang-ar>من نموذج التواصل أسفل الصفحة أو واتساب أو البريد الإلكتروني، وسيتواصل معك فريقنا.</p><p lang-en>Through the contact form below, WhatsApp or email, and our team will respond.</p></details>
+</section>
 <section id="contact"><div class="contact">
 <h2 lang-ar>طلب عرض سعر / مراسلة الإدارة</h2><h2 lang-en>Request a Proposal / Contact Us</h2>
 <p lang-ar>المكتب: الكرامة، دبي — الإمارات العربية المتحدة<br>الهاتف: <a href="tel:+971561743289" dir="ltr">+971 56 174 3289</a> · <a href="tel:+971562102016" dir="ltr">+971 56 210 2016</a><br>البريد: <a href="mailto:a.abubaker@tshyd-int.ae">a.abubaker@tshyd-int.ae</a> · <a href="mailto:a.gaffar@tshyd-int.ae">a.gaffar@tshyd-int.ae</a><br>الموقع: www.rsicorporate.com</p>
 <p lang-en>Office: Al Karama, Dubai, UAE<br>Phone: <a href="tel:+971561743289">+971 56 174 3289</a> · <a href="tel:+971562102016">+971 56 210 2016</a><br>Email: <a href="mailto:a.abubaker@tshyd-int.ae">a.abubaker@tshyd-int.ae</a> · <a href="mailto:a.gaffar@tshyd-int.ae">a.gaffar@tshyd-int.ae</a><br>Web: www.rsicorporate.com</p>
-</div></section>
 
+<form onsubmit="return sendMail(event)">
+<input id="fName" required placeholder="الاسم / Name">
+<input id="fEmail" type="email" required placeholder="البريد الإلكتروني / Email">
+<select id="fType"><option>طلب عرض سعر / Request a Proposal</option><option>استفسار عام / General Enquiry</option><option>شراكة / Partnership</option></select>
+<textarea id="fMsg" rows="4" required placeholder="رسالتك / Your message"></textarea>
+<button class="btn" type="submit">إرسال / Send</button></form>
+</div></section>
 <footer>تشييد العالمية للمقاولات (فرع من البحر الأحمر العالمية للمقاولات والتجارة) — دبي، الإمارات<br>TSHYD International Contracting (Br of Al Bahar Alahmar International Contracting Trading) — Dubai, UAE</footer>
 <a class="wa" href="https://wa.me/971561743289" target="_blank" rel="noopener">WhatsApp</a>
 <script>function toggleLang(){var en=document.body.classList.toggle('en');document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.getElementById('langBtn').textContent=en?'عربي':'EN';}</script>
+
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.12});
+document.querySelectorAll('section,.card,.proj').forEach(function(el){el.classList.add('reveal');io.observe(el)});
+function sendMail(e){e.preventDefault();var s=encodeURIComponent(document.getElementById('fType').value+' - '+document.getElementById('fName').value);var b=encodeURIComponent(document.getElementById('fMsg').value+'\n\n'+document.getElementById('fName').value+'\n'+document.getElementById('fEmail').value);location.href='mailto:a.abubaker@tshyd-int.ae?subject='+s+'&body='+b;return false;}
+</script>
 </body></html>
